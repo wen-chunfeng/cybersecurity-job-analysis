@@ -1,0 +1,26 @@
+
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 原始招聘数据和个人信息
+data/raw/
+data/interim/
+data/processed/
+data/annotation/
+
+# 本地模型和大文件
+models/
+*.gguf
+*.safetensors
+*.bin
+
+# 实验运行结果
+results/
+logs/
+
+# 本地环境文件
+.env
+.env.*

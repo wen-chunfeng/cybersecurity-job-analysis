@@ -1,0 +1,13 @@
+
+{
+  "search_limit": 200,
+  "max_candidates": 1000,
+  "request_interval_seconds": 0.5,
+  "command_timeout_seconds": 120,
+  "max_retries": 2,
+  "retry_interval_seconds": 2,
+  "minimum_jd_characters": 30,
+  "search_type": null,
+  "save_search_results": true,
+  "resume": true
+}

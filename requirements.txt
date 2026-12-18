@@ -1,0 +1,11 @@
+﻿pandas>=2.2
+numpy>=1.26
+scikit-learn>=1.5
+matplotlib>=3.9
+seaborn>=0.13
+tqdm>=4.66
+jsonschema>=4.23
+requests>=2.32
+openpyxl>=3.1
+
+openpyxl>=3.1.5
